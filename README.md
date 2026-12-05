@@ -1,1 +1,1 @@
-A Cooking Game in which you must quickly gather ingreidents to make a meal with. Specifically soup. 
+A Cooking Game in which you must quickly gather ingredeInts to make a meal with. Specifically soup. 
