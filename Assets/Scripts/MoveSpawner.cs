@@ -1,4 +1,4 @@
-using System.Runtime.CompilerServices;
+
 using UnityEngine;
 
 public class MoveSpawner : MonoBehaviour
@@ -9,23 +9,23 @@ public class MoveSpawner : MonoBehaviour
 
     public float speed_up_timer;
 
-    public float new_tickspeed;
+    public float speed_up_limit;
 
+    public Transform left_boundry;
+    public Transform right_boundry;
     
-    public Collider2D MoveArea;
-
+ 
     SpawnFood food_spawning_logic;
 
-    public float spawn_pos_offset;
+    public float spawner_position_limit;
 
     
     void Start()
     {
         countdown = tickspeed;
 
-        MoveArea = FindAnyObjectByType<Collider2D>();
-
-
+        left_boundry = FindAnyObjectByType<Transform>();
+        right_boundry = FindAnyObjectByType<Transform>();
 
     }
 
@@ -47,27 +47,25 @@ public class MoveSpawner : MonoBehaviour
     
         Vector2 new_position = transform.position;
 
-        new_position.x = Random.Range(MoveArea.bounds.min.x + spawn_pos_offset,MoveArea.bounds.max.x - spawn_pos_offset);
-
-   
+        new_position.x = Random.Range(-spawner_position_limit,spawner_position_limit);
 
         transform.position = new_position;
 
+        Debug.Log(transform.position.x); 
 
         countdown = tickspeed;
 
-         if(tickspeed > new_tickspeed)
+
+// Setting a spawn speed limit
+         if(tickspeed > speed_up_limit)
         {
             tickspeed -= speed_up_timer;
         }
         else
         {
-            tickspeed = new_tickspeed;
+            tickspeed = speed_up_limit;
         }
 
-     
-     
-    
         food_spawning_logic.SpawnIngredients();
 
         }

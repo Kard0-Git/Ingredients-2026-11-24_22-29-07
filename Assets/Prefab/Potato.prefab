@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 1554308046693733027}
   - component: {fileID: 1488724633958501158}
   m_Layer: 0
-  m_Name: Food_item
-  m_TagString: Untagged
+  m_Name: Potato
+  m_TagString: Ingredient
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: d652ad71f1784a44a8ef9a9c5c4b47eb, type: 3}
-  m_Color: {r: 0.026032407, g: 0.4245283, b: 0.120472394, a: 1}
+  m_Color: {r: 0.6886792, g: 0.555722, b: 0.13318795, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
