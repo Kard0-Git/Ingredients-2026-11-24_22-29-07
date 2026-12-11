@@ -22,4 +22,6 @@ public class DeleteFood : MonoBehaviour
             Destroy(collision.gameObject, 0.5f); 
         }
     }
+
+    
 }
