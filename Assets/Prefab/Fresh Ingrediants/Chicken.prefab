@@ -78,19 +78,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8764470747774113833, guid: 6d8c213b6be106b4483cfc59e6705933, type: 3}
+    - {fileID: -3586849526349427161, guid: 6d8c213b6be106b4483cfc59e6705933, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4770543319994459389, guid: 6d8c213b6be106b4483cfc59e6705933, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 8898630035096767862}
+      addedObject: {fileID: 7557522484655272098}
   m_SourcePrefab: {fileID: 100100000, guid: 6d8c213b6be106b4483cfc59e6705933, type: 3}
 --- !u!1 &213486705974082663 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4770543319994459389, guid: 6d8c213b6be106b4483cfc59e6705933, type: 3}
   m_PrefabInstance: {fileID: 4666339275073886362}
   m_PrefabAsset: {fileID: 0}
---- !u!60 &8898630035096767862
+--- !u!60 &7557522484655272098
 PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

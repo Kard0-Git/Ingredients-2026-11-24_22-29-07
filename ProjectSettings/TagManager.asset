@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ingredient
+  - Good_Ingrediant
+  - Bad_Ingrediant
   layers:
   - Default
   - TransparentFX

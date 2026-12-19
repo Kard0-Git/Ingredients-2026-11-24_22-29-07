@@ -17,7 +17,7 @@ public class DeleteFood : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ingredient"))
+        if (collision.gameObject.CompareTag("Good_Ingrediant") || collision.gameObject.CompareTag("Bad_Ingrediant"))
         {
             Destroy(collision.gameObject, 0.5f); 
         }

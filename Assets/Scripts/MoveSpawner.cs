@@ -11,11 +11,12 @@ public class MoveSpawner : MonoBehaviour
 
     public float speed_up_limit;
 
-    public Transform left_boundry;
-    public Transform right_boundry;
+    // public Transform left_boundry;
+    // public Transform right_boundry;
     
  
     SpawnFood food_spawning_logic;
+
 
     public float spawner_position_limit;
 
@@ -24,8 +25,8 @@ public class MoveSpawner : MonoBehaviour
     {
         countdown = tickspeed;
 
-        left_boundry = FindAnyObjectByType<Transform>();
-        right_boundry = FindAnyObjectByType<Transform>();
+        // left_boundry = FindAnyObjectByType<Transform>();
+        // right_boundry = FindAnyObjectByType<Transform>();
 
     }
 
@@ -45,13 +46,13 @@ public class MoveSpawner : MonoBehaviour
         if (countdown <= 0)
         {
     
+            
+    
         Vector2 new_position = transform.position;
 
         new_position.x = Random.Range(-spawner_position_limit,spawner_position_limit);
 
         transform.position = new_position;
-
-        Debug.Log(transform.position.x); 
 
         countdown = tickspeed;
 
