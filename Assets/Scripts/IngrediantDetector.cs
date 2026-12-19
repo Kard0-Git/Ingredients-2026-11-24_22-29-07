@@ -1,7 +1,9 @@
 using System.Collections.Generic;
 using System.Linq;
+using System.Numerics;
 using Unity.Collections;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class IngrediantDetector : MonoBehaviour
 {
@@ -107,11 +109,26 @@ public class IngrediantDetector : MonoBehaviour
             Debug.Log($"{word.Key} : {word.Value}");
         }
       
-      // return the highest frequency of an item in the dictionary
+      // display the key value pair with the highest value
       var highest_frequency = Good_food_frequency.Max(word => word.Key + word.Value);
 
+      
+      var highest_amount = Good_food_frequency.Max(food => food.Value);
+       
+       int second_max = 0;
+      //Getting the current second highest value
+      foreach(var item in Good_food_frequency.Values)
+        {
+           
+            
+            if(item>second_max && item < highest_amount)
+            {
+                second_max = item;
+            }
+        }
 
        Debug.Log($"Maximum value: {highest_frequency}");
+       Debug.Log($"Second highest value {second_max}");
 
         
 
