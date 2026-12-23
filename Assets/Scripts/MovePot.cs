@@ -24,6 +24,7 @@ public class MovePot : MonoBehaviour
     void FixedUpdate()
     {
         rb.linearVelocity = new Vector2(moveInput * speed, 0);
+      
     }
 
 }

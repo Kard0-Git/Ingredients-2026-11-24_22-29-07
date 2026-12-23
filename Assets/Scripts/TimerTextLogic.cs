@@ -6,11 +6,19 @@ public class timerTextLogic : MonoBehaviour
 
     public float timerAmount;
     public TMP_Text timer_text;
+    
     public float timer_to_start_text_timer;
+
+    UI_Handler UI_stuff;
+
+    MoveSpawner moveSpawner;
+    
 
     void Start()
     {
-        
+       UI_stuff = FindAnyObjectByType<UI_Handler>();
+       moveSpawner = FindAnyObjectByType<MoveSpawner>();
+       
     }
 
     // Update is called once per frame
@@ -40,6 +48,8 @@ public class timerTextLogic : MonoBehaviour
             
             timerAmount = 0;
             timer_text.text = "0";
+            moveSpawner.StopMovenmentAndSpawning();
+            UI_stuff.Showbtn();
         }
     }
 }

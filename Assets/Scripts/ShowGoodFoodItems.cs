@@ -1,16 +1,16 @@
 using UnityEngine;
 
-public class ShowGoodFoodItems : MonoBehaviour
+public class ShowSoupName : MonoBehaviour
 
 
 {
     IngrediantDetector food_items_detected;
 
-    public void ShowGoodFood()
+    public void ShowName()
     {
         food_items_detected = FindAnyObjectByType<IngrediantDetector>();
 
-        food_items_detected.GenerateSoupReceipe();
+        food_items_detected.GenerateSoupName();
     }
    
 }

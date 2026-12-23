@@ -17,10 +17,11 @@ public class MoveSpawner : MonoBehaviour
  
     SpawnFood food_spawning_logic;
 
-
     public float spawner_position_limit;
+    bool stopSpawnerMovenment = false;
 
-    
+    bool turnoffspawner = false;
+
     void Start()
     {
         countdown = tickspeed;
@@ -39,7 +40,9 @@ public class MoveSpawner : MonoBehaviour
     public void SpawnerPosition()
     {
 
-        food_spawning_logic = FindAnyObjectByType<SpawnFood>();
+        if (!turnoffspawner)
+        {
+            food_spawning_logic = FindAnyObjectByType<SpawnFood>();
 
         countdown -= Time.deltaTime;
 
@@ -70,9 +73,16 @@ public class MoveSpawner : MonoBehaviour
         food_spawning_logic.SpawnIngredients();
 
         }
+        }
+        
 
         
 
+    }
+
+    public void StopMovenmentAndSpawning()
+    {
+        turnoffspawner = true;
     }
 
     

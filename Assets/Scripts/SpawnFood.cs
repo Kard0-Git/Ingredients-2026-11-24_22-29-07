@@ -5,6 +5,7 @@ public class SpawnFood : MonoBehaviour
 {
 
     public List<GameObject> Food;
+
    // public Transform All_ingrediants;
 
     
@@ -17,12 +18,15 @@ public class SpawnFood : MonoBehaviour
     public void SpawnIngredients()
     {
 
-       // All_ingrediants = FindAnyObjectByType<Transform>();
+       
+              // All_ingrediants = FindAnyObjectByType<Transform>();
+             int Random_food = Random.Range(0,Food.Count);
 
-        int Random_food = Random.Range(0,Food.Count);
+            Instantiate(Food[Random_food],transform.position,Quaternion.identity);
 
-
-        Instantiate(Food[Random_food],transform.position,Quaternion.identity);
+        
+     
             
     }
+
 }
